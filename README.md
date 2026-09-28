@@ -1,9 +1,6 @@
-Here it is. 
-
-
 <div align="center">
 
-<img src="https://i.ibb.co/FYLP58B/Blue-Modern-Photo-Technology-You-Tube-Banner.png" alt="Banner" width="100%" />
+<img src="https://github.com/user-attachments/assets/6152c948-4d63-4d1a-bf3b-be08f47767d3" alt="Banner" width="100%" />
 
 <br/><br/>
 
