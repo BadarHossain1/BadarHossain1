@@ -60,7 +60,7 @@ My company, <a href="https://www.ravenence.com">Ravenence</a>, works with client
 | Degree | Where | When |
 | --- | --- | --- |
 | Masters in Information Technology | Shahjalal University of Science and Technology | Dec 2026 – now |
-| BSc in Computer Science and Engineering, CGPA 3.91 out of 4.00 | Leading University | Graduated July 2026 |
+| BSc in Computer Science and Engineering, CGPA 3.91 out of 4.00 | Leading University, Sylhet | Alumnus, graduated July 2026 |
 
 </details>
 
