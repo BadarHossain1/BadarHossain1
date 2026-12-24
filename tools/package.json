@@ -1,0 +1,8 @@
+{
+  "name": "control-room-readme",
+  "private": true,
+  "type": "module",
+  "description": "Draws the animated screens of the README. Only build.mjs needs sharp; the daily helper (live.mjs) needs nothing.",
+  "scripts": { "build": "node build.mjs", "live": "node live.mjs" },
+  "devDependencies": { "sharp": "^0.34.0" }
+}

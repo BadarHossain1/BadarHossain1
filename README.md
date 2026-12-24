@@ -1,217 +1,116 @@
-<div align="center">
+<!-- Every moving screen on this page is drawn by the code in /tools. The daily helper is .github/workflows/live.yml -->
 
-<img src="https://github.com/user-attachments/assets/6152c948-4d63-4d1a-bf3b-be08f47767d3" alt="Banner" width="100%" />
+<a href="https://www.badar-hossain.me"><picture><source media="(max-width: 767px)" srcset="assets/control-room-phone.svg"><img src="assets/control-room.svg" width="100%" alt="Badar Hossain, Co-Founder and COO of Ravenence, working with clients worldwide. An animated control room: a signal travels round a world map between clients in Leeds, Melbourne, the USA, London and Vancouver."></picture></a>
 
-<br/><br/>
-
-<img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=38&center=true&vCenter=true&width=650&height=80&duration=4000&lines=Hey+There!+👋;I'm+Badar+Hossain;COO+%40+Ravenence+🚀;Full-Stack+%26+AI+Developer+🤖;Researcher+%40+DeepNet+Lab+🔬" />
-
-<br/>
-
-<p>
-  <a href="https://badar-hossain-portfolio.vercel.app/"><img src="https://img.shields.io/badge/🌐 Portfolio-Visit-6e40c9?style=flat-square" /></a>&nbsp;
-  <a href="https://ravenence.com"><img src="https://img.shields.io/badge/Ravenence-ravenence.com-8b5cf6?style=flat-square&logo=vercel&logoColor=white" /></a>&nbsp;
-  <a href="https://linkedin.com/in/badar-hossain1"><img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=flat-square&logo=linkedin&logoColor=white" /></a>&nbsp;
-  <a href="https://dev.to/badar_hossain"><img src="https://img.shields.io/badge/Dev.to-Read-0A0A0A?style=flat-square&logo=dev.to&logoColor=white" /></a>&nbsp;
-  <img src="https://komarev.com/ghpvc/?username=badarhossain1&label=Profile+Views&color=6e40c9&style=flat-square" />
+<p align="center">
+<b>I help businesses get named when customers ask Google and AI who to choose.</b><br>
+My company, <a href="https://www.ravenence.com">Ravenence</a>, works with clients worldwide: the UK, the USA, Canada and Australia.
 </p>
 
-</div>
+<p align="center">
+<a href="https://www.ravenence.com/book?source=github"><img src="assets/btn-call.svg" height="38" alt="Book a call"></a>
+<a href="https://www.badar-hossain.me"><img src="assets/btn-site.svg" height="38" alt="Website"></a>
+<a href="https://www.linkedin.com/in/badar-hossain1/"><img src="assets/btn-linkedin.svg" height="38" alt="LinkedIn"></a>
+<a href="https://x.com/badar_ravenence"><img src="assets/btn-x.svg" height="38" alt="X"></a>
+<a href="mailto:badar@ravenence.com"><img src="assets/btn-email.svg" height="38" alt="Email"></a>
+</p>
+
+<a href="https://www.badar-hossain.me/about"><picture><source media="(max-width: 767px)" srcset="assets/id-card-phone.svg"><img src="assets/id-card.svg" width="100%" alt="Operator ID card with a photo of Badar Hossain. Co-Founder and COO of Ravenence Limited. Research Assistant at DeepNet Lab. Masters in Information Technology at Shahjalal University of Science and Technology. BSc in Computer Science and Engineering from Leading University, CGPA 3.91 out of 4.00."></picture></a>
+
+<!-- activity:start -->
+<a href="https://github.com/BadarHossain1"><picture><source media="(max-width: 767px)" srcset="assets/city-phone.svg"><img src="assets/city.svg" width="100%" alt="My last year on GitHub, drawn as a night city: 1,511 contributions on 236 days. The tallest tower is 9 Jan 2026, with 136. Private work is included."></picture></a>
+<a href="https://github.com/BadarHossain1"><picture><source media="(max-width: 767px)" srcset="assets/streak-phone.svg"><img src="assets/streak.svg" width="100%" alt="GitHub streak: 25 days in a row. My longest ever, and still going. 2,479 contributions since 2023: 2 in 2023, 448 in 2024, 540 in 2025, 1,489 in 2026. Busiest day of the week: Friday. GitHub badges: Pair Extraordinaire x3, Pull Shark x2, Quickdraw, YOLO."></picture></a>
+<!-- activity:end -->
+
+<a href="https://www.ravenence.com/work"><picture><source media="(max-width: 767px)" srcset="assets/client-wall-phone.svg"><img src="assets/client-wall.svg" width="100%" alt="Some of the websites Ravenence has built for clients"></picture></a>
+<a href="https://vitessesupercars.co.uk/"><picture><source media="(max-width: 767px)" srcset="assets/client-vitesse-supercars-phone.svg"><img src="assets/client-vitesse-supercars.svg" width="50%" alt="Vitesse Supercars: Supercar and luxury car hire, Leeds, UK. Website built by Ravenence."></picture></a><a href="https://www.fivestarmobilevalet.co.uk/"><picture><source media="(max-width: 767px)" srcset="assets/client-five-star-mobile-valet-phone.svg"><img src="assets/client-five-star-mobile-valet.svg" width="50%" alt="Five Star Mobile Valet: Mobile car valeting, London, UK. Website built by Ravenence."></picture></a><a href="https://www.peace-events.co.uk/"><picture><source media="(max-width: 767px)" srcset="assets/client-peace-events-phone.svg"><img src="assets/client-peace-events.svg" width="50%" alt="Peace Events: Islamic talks, classes and events, UK. Website built by Ravenence."></picture></a><a href="https://certusaccountants.co.uk/"><picture><source media="(max-width: 767px)" srcset="assets/client-certus-accountants-phone.svg"><img src="assets/client-certus-accountants.svg" width="50%" alt="Certus Accountants: Accounting and tax advice, London, UK. Website built by Ravenence."></picture></a><a href="https://sphservices.co.uk"><picture><source media="(max-width: 767px)" srcset="assets/client-sph-services-phone.svg"><img src="assets/client-sph-services.svg" width="50%" alt="SPH Services: Chauffeurs and private jets, London, UK. Website built by Ravenence."></picture></a><a href="https://www.al-shifaaremedies.com"><picture><source media="(max-width: 767px)" srcset="assets/client-al-shifaa-remedies-phone.svg"><img src="assets/client-al-shifaa-remedies.svg" width="50%" alt="Al-Shifaa Remedies: Black seed wellness shop, UK. Website built by Ravenence."></picture></a><a href="https://www.peacefoundationuk.com/"><picture><source media="(max-width: 767px)" srcset="assets/client-peace-foundation-phone.svg"><img src="assets/client-peace-foundation.svg" width="50%" alt="Peace Foundation: Volunteer-led aid charity, UK. Website built by Ravenence."></picture></a><a href="https://codespherenetwork.com"><picture><source media="(max-width: 767px)" srcset="assets/client-code-sphere-network-phone.svg"><img src="assets/client-code-sphere-network.svg" width="50%" alt="Code Sphere Network: Managed IT and cybersecurity, Vancouver, Canada. Website built by Ravenence."></picture></a><a href="https://www.alignment-ai.co"><picture><source media="(max-width: 767px)" srcset="assets/client-alignment-ai-phone.svg"><img src="assets/client-alignment-ai.svg" width="50%" alt="Alignment AI: AI systems for luxury builders, USA. Website built by Ravenence."></picture></a><a href="https://www.ravenence.com/work/melbourne-clean-pro"><picture><source media="(max-width: 767px)" srcset="assets/client-melbourne-clean-pro-phone.svg"><img src="assets/client-melbourne-clean-pro.svg" width="50%" alt="Melbourne Clean Pro: Commercial cleaning, Melbourne, Australia. Website built by Ravenence."></picture></a>
+
+<a href="https://www.badar-hossain.me/work"><picture><source media="(max-width: 767px)" srcset="assets/more-projects-phone.svg"><img src="assets/more-projects.svg" width="100%" alt="More projects: fashion, chocolate, cars, watches and travel"></picture></a>
+<a href="https://aura-seven-nu.vercel.app/"><picture><source media="(max-width: 767px)" srcset="assets/client-aura-phone.svg"><img src="assets/client-aura.svg" width="50%" alt="AURA: Fashion brand website. Live website."></picture></a><a href="https://cacao-ateliar.vercel.app/"><picture><source media="(max-width: 767px)" srcset="assets/client-cacao-atelier-phone.svg"><img src="assets/client-cacao-atelier.svg" width="50%" alt="Cacao Atelier: Handmade chocolate shop. Live website."></picture></a><a href="https://glow-customz-woad.vercel.app/"><picture><source media="(max-width: 767px)" srcset="assets/client-glow-customz-phone.svg"><img src="assets/client-glow-customz.svg" width="50%" alt="Glow Customz: Car lighting and styling shop. Live website."></picture></a><a href="https://chronora-timepieces-ck3y.vercel.app/"><picture><source media="(max-width: 767px)" srcset="assets/client-chronora-phone.svg"><img src="assets/client-chronora.svg" width="50%" alt="Chronora: Premium watch shop. Live website."></picture></a><a href="https://pgt-nine.vercel.app/"><picture><source media="(max-width: 767px)" srcset="assets/client-premier-group-travels-phone.svg"><img src="assets/client-premier-group-travels.svg" width="50%" alt="Premier Group Travels: Chauffeur and car hire. Live website."></picture></a><a href="https://www.ravenence.com/book?source=github"><picture><source media="(max-width: 767px)" srcset="assets/client-free-phone.svg"><img src="assets/client-free.svg" width="50%" alt="This screen is free. Your website next? Book a call."></picture></a>
+
+<a href="https://www.badar-hossain.me"><picture><source media="(prefers-reduced-motion: reduce) and (max-width: 767px)" srcset="assets/ride-phone-still.webp"><source media="(prefers-reduced-motion: reduce)" srcset="assets/ride-still.webp"><source media="(max-width: 767px)" srcset="assets/ride-phone.webp"><img src="assets/ride.webp" width="100%" alt="A ride through badar-hossain.me: a night train pulls in, you walk through the carriage, and a passenger's laptop shows a client website. Take the ride."></picture></a>
+
+<!-- articles:start -->
+<a href="https://www.badar-hossain.me/blog/why-founders-should-build-a-personal-brand"><picture><source media="(max-width: 767px)" srcset="assets/article-1-phone.svg"><img src="assets/article-1.svg" width="100%" alt="Article: Why Founders Should Build a Personal Brand Alongside Their Company, 10 Jul 2026"></picture></a>
+<a href="https://www.badar-hossain.me/blog/what-is-full-stack-development-2026"><picture><source media="(max-width: 767px)" srcset="assets/article-2-phone.svg"><img src="assets/article-2.svg" width="100%" alt="Article: What Full-Stack Development Actually Means in 2026, 2 Jul 2026"></picture></a>
+<a href="https://www.badar-hossain.me/blog/machine-learning-explained"><picture><source media="(max-width: 767px)" srcset="assets/article-3-phone.svg"><img src="assets/article-3.svg" width="100%" alt="Article: Machine Learning Explained: From Data to Prediction, 20 Jun 2026"></picture></a>
+<!-- articles:end -->
+
+<details>
+<summary><b>Work and leadership</b></summary>
+<br>
+
+| Role | Where | When |
+| --- | --- | --- |
+| Co-Founder & Chief Operating Officer | [Ravenence Limited](https://www.ravenence.com/team/badar-hossain) | Sept 2025 – now |
+| Research Assistant (undergraduate until Sept 2026) | [DeepNet Lab](https://deepnetlab.com/team/badarhossain) | Dec 2024 – now |
+| Automation Specialist | [Veltrices](https://veltrices.studio/) | Jan 2026 – July 2026 |
+| Front-End Developer | IEEE Computer Society, Leading University chapter | Mar 2025 – June 2025 |
+| Secretary General | Leading University Social Services Club | 2025 – 2026 |
+| IT Secretary | Leading University Research Society | |
+| Program Coordinator | IEEE Computer Society, Leading University chapter | |
+| IT Secretary Lead | Leading University Computer Club | |
+
+</details>
+
+<details>
+<summary><b>Education</b></summary>
+<br>
+
+| Degree | Where | When |
+| --- | --- | --- |
+| Masters in Information Technology | Shahjalal University of Science and Technology | Dec 2026 – now |
+| BSc in Computer Science and Engineering, CGPA 3.91 out of 4.00 | Leading University | Graduated July 2026 |
+
+</details>
+
+<details>
+<summary><b>Awards</b></summary>
+<br>
+
+| Award | From | When |
+| --- | --- | --- |
+| Top 3 of 40 universities, for a climate project | FIVDB and the British Council | March 2025 |
+| Distinguished Leadership & Service Award | IEEE Computer Society, Leading University chapter | July 2026 |
+| Senior Organizer | 3rd Student Research Conference, Leading University | 2026 |
+| Finalist, 3 Minute Project Presentation | Leading University Business Club | October 2024 |
+
+</details>
+
+<details>
+<summary><b>Tools I use</b></summary>
+<br>
+
+| For | Tools |
+| --- | --- |
+| Building | Next.js, React, TypeScript, Node.js, React Native, Expo, Supabase, REST APIs |
+| Automating | n8n, Make, GoHighLevel, CRM systems, AI chatbots |
+| Getting found | SEO, AEO, GEO, structured data |
+| Working with AI | LLMs, RAG, machine learning, OCR |
+
+</details>
+
+<picture><source media="(max-width: 767px)" srcset="assets/links-phone.svg"><img src="assets/links.svg" width="100%" alt="Find Badar Hossain everywhere: links to every profile"></picture>
+
+<p align="center">
+<a href="https://www.badar-hossain.me"><img src="assets/link-website.svg" height="38" alt="Badar Hossain's website"></a>
+<a href="https://www.ravenence.com/team/badar-hossain"><img src="assets/link-ravenence.svg" height="38" alt="Badar Hossain at Ravenence"></a>
+<a href="https://www.linkedin.com/in/badar-hossain1/"><img src="assets/link-linkedin.svg" height="38" alt="Badar Hossain on LinkedIn"></a>
+<a href="https://x.com/badar_ravenence"><img src="assets/link-x.svg" height="38" alt="Badar Hossain on X"></a>
+<a href="https://www.crunchbase.com/person/badar-hossain"><img src="assets/link-crunchbase.svg" height="38" alt="Badar Hossain on Crunchbase"></a>
+<a href="https://peerlist.io/badar12041"><img src="assets/link-peerlist.svg" height="38" alt="Badar Hossain on Peerlist"></a>
+<a href="https://dev.to/badar_hossain"><img src="assets/link-devto.svg" height="38" alt="Badar Hossain on Dev.to"></a>
+<a href="https://orcid.org/0009-0004-5545-2714"><img src="assets/link-orcid.svg" height="38" alt="Badar Hossain on ORCID"></a>
+<a href="https://ieeexplore.ieee.org/author/558657884528616"><img src="assets/link-ieee.svg" height="38" alt="Badar Hossain on IEEE Xplore"></a>
+<a href="https://www.researchgate.net/profile/Badar-Hossain"><img src="assets/link-researchgate.svg" height="38" alt="Badar Hossain on ResearchGate"></a>
+<a href="https://deepnetlab.com/team/badarhossain"><img src="assets/link-deepnet.svg" height="38" alt="Badar Hossain at DeepNet Lab"></a>
+<a href="https://www.facebook.com/badar.hossain.92/"><img src="assets/link-facebook.svg" height="38" alt="Badar Hossain on Facebook"></a>
+<a href="https://www.instagram.com/badar.hossain04/"><img src="assets/link-instagram.svg" height="38" alt="Badar Hossain on Instagram"></a>
+</p>
+
+<a href="https://www.ravenence.com/book?source=github"><picture><source media="(max-width: 767px)" srcset="assets/book-a-call-phone.svg"><img src="assets/book-a-call.svg" width="100%" alt="Your customers ask Google and AI who to choose. Be the answer. Book a call."></picture></a>
 
----
-
-## 👨‍💻 About Me
-
-I'm **Badar Hossain** — **COO & Full-Stack Developer** at **[Ravenence](https://ravenence.com)** and **Undergraduate Research Assistant** at **DeepNet Lab**. I build digital systems — websites, apps, AI automation, and growth infrastructure — that help businesses operate smarter and scale faster.
-
-With a CGPA of **3.92/4.00** in Computer Science & Engineering, I work at the intersection of **software engineering**, **AI development**, and **business strategy**. My work spans hands-on full-stack development all the way to leading operations and delivery at Ravenence, where we've served **50+ businesses** across automation, web, and app projects.
-
-
-Name        : Badar Hossain
-Role        : COO & Full-Stack Developer @ Ravenence
-Research    : Undergraduate Research Assistant @ DeepNet Lab
-University  : Leading University, Sylhet — BSc CSE (CGPA: 3.92 / 4.00)
-Focus Areas : Full-Stack Dev · AI Automation · SEO/AEO · ML Research
-Email       : badar12041@gmail.com
-Portfolio   : https://badar-hossain-portfolio.vercel.app/
-
-
-## 🏢 Ravenence — What We Build
-
-> *"Systems that work while you sleep."* — We build websites, apps, and AI-powered automation that brings in more revenue.
-
-<a href="https://ravenence.com/contact"><img src="https://img.shields.io/badge/🗓 Book a Free Strategy Call-ravenence.com-6e40c9?style=for-the-badge" /></a>
-
-| Service                                                                     | Description                                                                            |
-| --------------------------------------------------------------------------- | -------------------------------------------------------------------------------------- |
-| 🤖 **[AI Automation](https://ravenence.com/services/ai-automation)**        | Lead qualification bots, automated follow-ups, 24/7 support, sales pipeline automation |
-| 🌐 **[Website Design & Build](https://ravenence.com/services/websites)**    | High-converting landing pages, e-commerce, SEO & AEO-ready, fast-loading sites         |
-| 📱 **[App Development](https://ravenence.com/services/apps)**               | MVPs, iOS & Android apps, web apps, API & third-party integrations                     |
-| 📧 **[Email Marketing & CRM](https://ravenence.com/services/email-crm)**    | Automated sequences, GoHighLevel, HubSpot, customer segmentation                       |
-| 📊 **[Analytics & Optimization](https://ravenence.com/services/analytics)** | Conversion tracking, A/B testing, revenue dashboards                                   |
-| 🧭 **[Strategy & Consulting](https://ravenence.com/services/consulting)**   | Automation roadmaps, tool audits, growth planning for SMBs                             |
-
-> Powered by: **OpenAI · Claude · Next.js · React · Node.js · Supabase · AWS · Zapier · Make · n8n · GoHighLevel · HubSpot · Vercel**
-
----
-
-## 🛠️ Tech Stack
-
-### 🎨 Frontend
-
-![HTML5](https://img.shields.io/badge/HTML5-%23E34F26.svg?style=flat-square\&logo=html5\&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-%231572B6.svg?style=flat-square\&logo=css3\&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-%23323330.svg?style=flat-square\&logo=javascript\&logoColor=%23F7DF1E)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square\&logo=typescript\&logoColor=white)
-![React](https://img.shields.io/badge/React-%2320232a.svg?style=flat-square\&logo=react\&logoColor=%2361DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-black?style=flat-square\&logo=next.js\&logoColor=white)
-![React Native](https://img.shields.io/badge/React%20Native-20232A?style=flat-square\&logo=react\&logoColor=61DAFB)
-![Expo](https://img.shields.io/badge/Expo-000020?style=flat-square\&logo=expo\&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/TailwindCSS-%2338B2AC.svg?style=flat-square\&logo=tailwind-css\&logoColor=white)
-![React Router](https://img.shields.io/badge/React_Router-CA4245?style=flat-square\&logo=react-router\&logoColor=white)
-![React Hook Form](https://img.shields.io/badge/React%20Hook%20Form-%23EC5990.svg?style=flat-square\&logo=reacthookform\&logoColor=white)
-
-### ⚙️ Backend & Database
-
-![Node.js](https://img.shields.io/badge/Node.js-6DA55F?style=flat-square\&logo=node.js\&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-%23404d59.svg?style=flat-square\&logo=express\&logoColor=%2361DAFB)
-![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=flat-square\&logo=mongodb\&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square\&logo=supabase\&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-%23039BE5.svg?style=flat-square\&logo=firebase)
-
-### 🤖 AI, Automation & Growth
-
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square\&logo=openai\&logoColor=white)
-![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square\&logo=n8n\&logoColor=white)
-![Zapier](https://img.shields.io/badge/Zapier-FF4A00?style=flat-square\&logo=zapier\&logoColor=white)
-![Make](https://img.shields.io/badge/Make-6D00CC?style=flat-square\&logo=make\&logoColor=white)
-![GoHighLevel](https://img.shields.io/badge/GoHighLevel-00A0DC?style=flat-square\&logoColor=white)
-![HubSpot](https://img.shields.io/badge/HubSpot-FF7A59?style=flat-square\&logo=hubspot\&logoColor=white)
-
-### ☁️ Hosting & DevOps
-
-![Vercel](https://img.shields.io/badge/Vercel-%23000000.svg?style=flat-square\&logo=vercel\&logoColor=white)
-![Netlify](https://img.shields.io/badge/Netlify-%23000000.svg?style=flat-square\&logo=netlify\&logoColor=#00C7B7)
-![AWS](https://img.shields.io/badge/AWS-FF9900?style=flat-square\&logo=amazonaws\&logoColor=white)
-![Git](https://img.shields.io/badge/Git-%23F05033.svg?style=flat-square\&logo=git\&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?style=flat-square\&logo=github\&logoColor=white)
-
-### 🔬 ML & Research
-
-![Machine Learning](https://img.shields.io/badge/Machine%20Learning-FF6F00?style=flat-square\&logo=tensorflow\&logoColor=white)
-![Deep Learning](https://img.shields.io/badge/Deep%20Learning-013243?style=flat-square\&logo=numpy\&logoColor=white)
-![C++](https://img.shields.io/badge/C++-%2300599C.svg?style=flat-square\&logo=c%2B%2B\&logoColor=white)
-
----
-
-## 🚀 Featured Projects
-
-| Project               | Description                                                                                                | Stack                                 | Links                                                                                                      |
-| --------------------- | ---------------------------------------------------------------------------------------------------------- | ------------------------------------- | ---------------------------------------------------------------------------------------------------------- |
-| 🏆 **Contestify**     | Full-featured contest creation platform with admin & creator dashboards, Stripe payments, and leaderboards | MERN · Firebase · Stripe · Tailwind   | [Live](https://contestify.netlify.app/) · [Code](https://github.com/BadarHossain1/Contestify-Client-Side)  |
-| 🔍 **ProdSphere**     | Product query & recommendation platform with JWT auth, Google/GitHub login                                 | React · MongoDB · JWT · Firebase      | [Live](https://prod-sphere.netlify.app/) · [Code](https://github.com/BadarHossain1/ProdSphere-Client-Side) |
-| 🌏 **TourEase**       | Southeast Asia tourist spot discovery platform with CRUD and auth                                          | React · MongoDB · Firebase · Tailwind | [Live](https://tourease-b114f.web.app/) · [Code](https://github.com/BadarHossain1/TourEase-Client-Side)    |
-| 🏠 **Royalty Estate** | Real estate listings platform with search, protected routes, and profile management                        | React · Firebase · DaisyUI            | [Live](https://royalty-estate-d7d9e.web.app/) · [Code](https://github.com/BadarHossain1/Royalty-estate)    |
-
----
-
-## 💼 Experience
-
-**🏢 COO & Full-Stack Developer — [Ravenence](https://ravenence.com)** *(Current)*
-
-> Leading technical operations and delivery — AI automation, full-stack systems, SEO/AEO, CRM, and web/app development for 50+ businesses.
-
-**🔬 Undergraduate Research Assistant — DeepNet Lab** *(Dec 2024 – Present)*
-
-> Research at the intersection of machine learning, deep learning, and social computing. Focus on sentiment analysis of social media and public behavior modeling.
-
-**💻 Front-End Developer — IEEE LU SB Chapter** *(Mar 2025 – Present)*
-
-> Designed and developed interactive pages and reusable React.js components for the chapter's official website.
-
----
-
-## 📄 Research & Publications
-
-| Paper                                                                                                                                                                          | Publisher       | Status                             |
-| ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | --------------- | ---------------------------------- |
-| [The Role of Social Media in Sustaining and Organizing Movements: A Case Study of July Movement in Bangladesh](https://link.springer.com/chapter/10.1007/978-3-032-15346-3_46) | **Springer**    | ✅ Published                        |
-| [Epilepsy Risk Prediction through Enhanced Machine Learning and Diverse Feature Selection Approaches](https://ieeexplore.ieee.org/document/11429453)                           | **IEEE Xplore** | ✅ Published                        |
-| IEEE QPAIN 2025 Paper                                                                                                                                                          | **IEEE**        | 🔄 Accepted — Awaiting Publication |
-
----
-
-## 🏅 Honors & Achievements
-
-* 🥉 **Top 3 Project Recognition** — FIVDB & British Council *(Mar 2025)*: Climate Action project ranked top 3 out of 40 universities nationally
-* 🏆 **Finalist — 3 Minute Project Presentation** — Leading University Business Club *(Oct 2024)*: Pitched ML & AI in Smart Agriculture against top university teams
-
----
-
-## 👥 Leadership
-
-| Role                  | Organization                               |
-| --------------------- | ------------------------------------------ |
-| Secretary General     | Leading University Social Services Club    |
-| IT Secretary          | Leading University Research Society (LURS) |
-| IT Secretary Lead     | Leading University Computer Club           |
-| Program Coordinator   | IEEE Computer Society LU SB Chapter        |
-| ICT Instructor        | Leading University Social Services Club    |
-| Education Coordinator | Leading University Social Services Club    |
-
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=BadarHossain1&theme=tokyonight&hide_border=true&include_all_commits=false&count_private=false" height="165" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=BadarHossain1&theme=tokyonight&hide_border=true&layout=compact" height="165" />
-
-<br/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=BadarHossain1&theme=tokyonight&hide_border=true" />
-
-<br/>
-
-![](https://github-profile-trophy.vercel.app/?username=BadarHossain1\&theme=tokyonight\&no-frame=true\&no-bg=true\&margin-w=6\&column=7)
-
-</div>
-
----
-
-## 🤝 Connect With Me
-
-<div align="center">
-
-<a href="https://badar-hossain-portfolio.vercel.app/" target="_blank">
-  <img src="https://img.shields.io/badge/🌐 Portfolio-badar--hossain--portfolio.vercel.app-6e40c9?style=for-the-badge" />
-</a>
-
-<br/><br/>
-
-<a href="https://ravenence.com" target="_blank">
-  <img src="https://img.shields.io/badge/Ravenence-ravenence.com-8b5cf6?style=for-the-badge&logo=vercel&logoColor=white" />
-</a>&nbsp;
-<a href="https://linkedin.com/in/badar-hossain1" target="_blank">
-  <img src="https://img.shields.io/badge/LinkedIn-Badar%20Hossain-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>&nbsp;
-<a href="https://dev.to/badar_hossain" target="_blank">
-  <img src="https://img.shields.io/badge/Dev.to-badar__hossain-0A0A0A?style=for-the-badge&logo=dev.to&logoColor=white" />
-</a>&nbsp;
-<a href="https://fb.com/badar.hossain.92" target="_blank">
-  <img src="https://img.shields.io/badge/Facebook-badar.hossain-1877F2?style=for-the-badge&logo=facebook&logoColor=white" />
-</a>
-
-<br/><br/>
-
-![](https://quotes-github-readme.vercel.app/api?type=vertical\&theme=tokyonight)
-
-</div>
-
----
-
-<div align="center">
-  <sub>Built with ❤️ by Badar Hossain &nbsp;|&nbsp; COO & Full-Stack Developer at <a href="https://ravenence.com">Ravenence</a> &nbsp;|&nbsp; URA at DeepNet Lab</sub>
-</div>
-```
+<p align="center">
+<img src="https://komarev.com/ghpvc/?username=badarhossain1&label=VISITORS&color=4f46e5&style=flat-square" alt="Visitor counter"><br>
+<sub>© 2026 Badar Hossain</sub>
+</p>
